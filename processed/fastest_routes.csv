@@ -1,0 +1,11 @@
+Factory,State/Province,Total_Shipments,Total_Records,Average_Lead_Time,Minimum_Lead_Time,Maximum_Lead_Time,Lead_Time_Std,Route,Delayed_Shipments,Delay_Percentage,Efficiency_Score
+Secret Factory,New Mexico,2,2,906.0,904.0,908.0,2.83,Secret Factory -> New Mexico,2,100.0,99.89
+Secret Factory,Nebraska,1,1,906.0,906.0,906.0,0.0,Secret Factory -> Nebraska,1,100.0,100.0
+The Other Factory,Louisiana,1,1,907.0,907.0,907.0,0.0,The Other Factory -> Louisiana,1,100.0,99.93
+The Other Factory,Connecticut,2,2,907.5,906.0,909.0,2.12,The Other Factory -> Connecticut,2,100.0,99.82
+Wicked Choccy's,Maine,2,2,908.0,908.0,908.0,0.0,Wicked Choccy's -> Maine,2,100.0,99.86
+Secret Factory,Mississippi,1,1,908.0,908.0,908.0,0.0,Secret Factory -> Mississippi,1,100.0,99.86
+Secret Factory,Louisiana,2,2,908.5,908.0,909.0,0.71,Secret Factory -> Louisiana,2,100.0,99.8
+Secret Factory,Delaware,1,1,909.0,909.0,909.0,0.0,Secret Factory -> Delaware,1,100.0,99.8
+Secret Factory,Minnesota,1,1,909.0,909.0,909.0,0.0,Secret Factory -> Minnesota,1,100.0,99.8
+Secret Factory,South Carolina,1,1,909.0,909.0,909.0,0.0,Secret Factory -> South Carolina,1,100.0,99.8

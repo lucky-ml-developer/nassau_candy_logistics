@@ -1,0 +1,11 @@
+Factory,State/Province,Total_Shipments,Total_Records,Average_Lead_Time,Minimum_Lead_Time,Maximum_Lead_Time,Lead_Time_Std,Route,Delayed_Shipments,Delay_Percentage,Efficiency_Score
+Sugar Shack,New Jersey,1,1,1642.0,1642.0,1642.0,0.0,Sugar Shack -> New Jersey,1,100.0,50.0
+Secret Factory,New Hampshire,1,1,1641.0,1641.0,1641.0,0.0,Secret Factory -> New Hampshire,1,100.0,50.07
+Sugar Shack,Connecticut,1,1,1641.0,1641.0,1641.0,0.0,Sugar Shack -> Connecticut,1,100.0,50.07
+Wicked Choccy's,West Virginia,2,2,1639.0,1639.0,1639.0,0.0,Wicked Choccy's -> West Virginia,2,100.0,50.2
+Lot's O' Nuts,North Dakota,4,5,1638.2,1637.0,1640.0,1.64,Lot's O' Nuts -> North Dakota,5,100.0,50.19
+Sugar Shack,California,1,1,1638.0,1638.0,1638.0,0.0,Sugar Shack -> California,1,100.0,50.27
+The Other Factory,Nevada,1,1,1638.0,1638.0,1638.0,0.0,The Other Factory -> Nevada,1,100.0,50.27
+Sugar Shack,Washington,1,1,1638.0,1638.0,1638.0,0.0,Sugar Shack -> Washington,1,100.0,50.27
+Secret Factory,Connecticut,1,1,1638.0,1638.0,1638.0,0.0,Secret Factory -> Connecticut,1,100.0,50.27
+Sugar Shack,Ohio,2,2,1637.5,1635.0,1640.0,3.54,Sugar Shack -> Ohio,2,100.0,50.17
