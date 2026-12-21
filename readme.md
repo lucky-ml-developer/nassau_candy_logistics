@@ -1,72 +1,55 @@
-# Factory-to-Customer Shipping Route Efficiency Analysis
+# Nassau Candy Logistics
+### Factory-to-Customer Shipping Route Efficiency Analysis
 
-## Nassau Candy Distributor
+## Project Overview
+This project focuses on analyzing shipping and logistics operations for Nassau Candy Distributor using Python-based data analysis and visualization.
 
-### Project Overview
-This project analyzes factory-to-customer shipping operations to understand route efficiency, factory performance, shipping mode performance, and order-to-ship lead times.
+The goal is to explore logistics data, understand shipping patterns, and identify opportunities to improve delivery efficiency.
 
-The objective is to identify potential bottlenecks and provide data-based insights that can help improve shipping operations.
+## Objectives
+- Analyze shipping and distribution data.
+- Study factory-to-customer shipping routes.
+- Visualize logistics performance.
+- Identify patterns and operational inefficiencies.
+- Support data-driven logistics decisions.
 
-### Project Objectives
-- Analyze shipping routes and their performance.
-- Evaluate factory-level performance.
-- Identify potential route bottlenecks.
-- Compare different shipping modes.
-- Validate order-to-ship lead time calculations.
-- Present analysis through visualizations and an interactive dashboard.
+## Project Structure
+- `dashboard/` – Dashboard-related files
+- `data/` – Project datasets
+- `processed/` – Processed data
+- `src/` – Source code
+- `readme.md` – Project documentation
+- `requirements.txt` – Python dependencies
 
-### Technologies Used
+## Technologies
 - Python
-- Pandas
-- NumPy
-- Matplotlib
-- Streamlit
+- Data Analysis
+- Data Visualization
 
-### Project Structure
-```text
-Nassau_Candy_Logistics/
-├── dashboard/
-│   └── app.py
-├── data/
-│   └── sample_dataset.csv
-├── notebook/
-├── processed/
-├── src/
-├── README.md
-└── requirements.txt
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/lucky-ml-developer/nassau_candy_logistics.git
 ```
 
-### How to Run the Project
+Open the project folder:
 
-1. Clone or download this repository.
-2. Open the project folder in VS Code.
-3. Install the required libraries:
+```bash
+cd nassau_candy_logistics
+```
+
+Install dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-4. Start the Streamlit dashboard:
+## Project Status
+Development and analysis in progress.
 
-```bash
-streamlit run dashboard/app.py
-```
+## Author
+Lucky
 
-5. Open the local URL displayed in your terminal.
-
-### Analysis Modules
-- Route Analysis
-- Factory Performance Analysis
-- Route Bottleneck Analysis
-- Shipping Mode Analysis
-- Lead Time Validation
-- Performance Visualizations
-
-### Dashboard
-The Streamlit dashboard presents analysis tables, performance charts, and project metrics.
-
-### Project Status
-Analysis scripts and the interactive dashboard have been developed. Results should be reviewed and validated before making operational recommendations.
-
-### Conclusion
-This project demonstrates how Python-based data analysis and visualization can be used to study shipping operations and identify areas that may require further investigation.
+GitHub: https://github.com/lucky-ml-developer
